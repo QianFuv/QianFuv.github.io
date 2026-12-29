@@ -1,0 +1,912 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <meta name="keywords" content="Hexo Theme Keep">
+    <meta name="description" content="Hexo Theme Keep">
+    <meta name="author" content="浅风">
+    
+    <title>
+        
+            PA遐思 |
+        
+        浅风的部落格
+    </title>
+    
+<link rel="stylesheet" href="/css/style.css">
+
+    
+        <link rel="shortcut icon" href="https://cdn.sa.net/2024/03/23/7FWPLVKiYQTlzyt.webp">
+    
+    
+<link rel="stylesheet" href="/font/css/fontawesome.min.css">
+
+    
+<link rel="stylesheet" href="/font/css/regular.min.css">
+
+    
+<link rel="stylesheet" href="/font/css/solid.min.css">
+
+    
+<link rel="stylesheet" href="/font/css/brands.min.css">
+
+    
+        
+            
+        
+            
+                
+<link rel="stylesheet" href="/css/custom.css">
+
+            
+        
+            
+                
+<link rel="stylesheet" href="/font/JetBrainsLxgwNerdMono-Regular/result.css">
+
+            
+        
+    
+    <script>
+        (function () {
+            let theme = localStorage.getItem('KEEP-THEME-STATUS');
+            let classname = "";
+            if (!theme || (JSON.parse(theme).isAutoTheme)){
+                classname = (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) ? "dark-mode" : "light-mode";
+            }
+            else{
+                classname = JSON.parse(theme).isDark ? "dark-mode" : "light-mode";
+            }
+            document.documentElement.classList.add(classname);
+        })();
+    </script>
+    <script class="keep-theme-configurations">
+    const KEEP = window.KEEP || {}
+    KEEP.hexo_config = {"hostname":"blog.qianfuv.fun","root":"/","language":"zh-CN"}
+    KEEP.theme_config = {"base_info":{"primary_color":"#0066cc","title":"浅风的部落格","author":"浅风","avatar":"https://cdn.sa.net/2024/03/23/CbOeMtc8HjqwrPx.webp","logo":"https://cdn.sa.net/2024/03/23/7FWPLVKiYQTlzyt.webp","favicon":"https://cdn.sa.net/2024/03/23/7FWPLVKiYQTlzyt.webp"},"menu":{"home":"/","archives":"/archives","categories":"/categories"},"first_screen":{"enable":true,"background_img":"/images/bg2.svg","background_img_dark":"/images/bg2.svg","description":"浅浅如风 盈盈如月","hitokoto":false},"social_contact":{"enable":true,"links":{"github":"https://github.com/QianFuv","weixin":"img | https://cdn.sa.net/2024/04/02/cEoJfmFinYUzCGl.jpg","qq":"img | https://cdn.sa.net/2024/04/02/YRIfHjNwlZ1GaEM.jpg","weibo":null,"zhihu":null,"twitter":null,"x":null,"facebook":null,"email":"qianfuv@qq.com"}},"scroll":{"progress_bar":true,"percent":true,"hide_header":false},"home":{"announcement":null,"category":true,"tag":false,"post_datetime":"updated","post_datetime_format":"YYYY年MM月DD日"},"post":{"author_badge":{"enable":false,"level_badge":true,"custom_badge":["One","Two","Three"]},"word_count":{"wordcount":true,"min2read":true},"datetime_format":"YYYY年MM月DD日","copyright_info":{"custom_license":"CC BY-NC-ND 4.0","custom_link":"https://creativecommons.org/licenses/by-nc-nd/4.0/deed.zh-hans"},"share":false,"reward":{"enable":false,"img_link":null,"text":null,"icon":null}},"code_block":{"tools":{"enable":true,"style":"default"},"highlight_theme":"default"},"toc":{"enable":true,"number":false,"expand_all":true,"init_open":true,"layout":"right"},"website_count":{"busuanzi_count":{"enable":false,"site_uv":false,"site_pv":false,"page_pv":false}},"local_search":{"enable":true,"preload":true,"field":"post","content":true,"format":"striptags"},"comment":{"enable":false,"use":null,"valine":{"appid":null,"appkey":null,"server_urls":null,"placeholder":null},"gitalk":{"github_id":null,"github_admins":null,"repository":null,"client_id":null,"client_secret":null,"proxy":null},"twikoo":{"env_id":null,"region":null,"version":"1.6.36"},"waline":{"server_url":null,"reaction":false,"version":null},"giscus":{"repo":null,"repo_id":null,"category":"Announcements","category_id":null,"reactions_enabled":false},"artalk":{"server":null},"disqus":{"shortname":null}},"rss":{"enable":false},"lazyload":{"enable":false},"cdn":{"enable":false,"provider":null,"custom":{"enable":false,"url":null}},"pjax":{"enable":true},"footer":{"since":2021,"word_count":false,"site_deploy":{"enable":false,"provider":"vercel","url":null},"record":{"enable":false,"list":[{"code":null,"link":null}]}},"inject":{"enable":true,"css":[null,"/css/custom.css","/font/JetBrainsLxgwNerdMono-Regular/result.css"],"js":[null]},"root":"","search_db_path":"keep-search.json","source_data":{},"version":"4.3.0"}
+    KEEP.language_ago = {"second":"%s 秒前","minute":"%s 分钟前","hour":"%s 小时前","day":"%s 天前","week":"%s 周前","month":"%s 个月前","year":"%s 年前"}
+    KEEP.language_code_block = {"copy":"复制代码","copied":"已复制","fold":"折叠代码块","folded":"已折叠"}
+    KEEP.language_copy_copyright = {"copy":"复制版权信息","copied":"已复制","title":"原文标题","author":"原文作者","link":"原文链接"}
+  </script>
+<meta name="generator" content="Hexo 8.1.2"><style>mjx-container[jax="SVG"] {
+  direction: ltr;
+}
+
+mjx-container[jax="SVG"] > svg {
+  overflow: visible;
+}
+
+mjx-container[jax="SVG"][display="true"] {
+  display: block;
+  text-align: center;
+  margin: 1em 0;
+}
+
+mjx-container[jax="SVG"][justify="left"] {
+  text-align: left;
+}
+
+mjx-container[jax="SVG"][justify="right"] {
+  text-align: right;
+}
+
+g[data-mml-node="merror"] > g {
+  fill: red;
+  stroke: red;
+}
+
+g[data-mml-node="merror"] > rect[data-background] {
+  fill: yellow;
+  stroke: none;
+}
+
+g[data-mml-node="mtable"] > line[data-line] {
+  stroke-width: 70px;
+  fill: none;
+}
+
+g[data-mml-node="mtable"] > rect[data-frame] {
+  stroke-width: 70px;
+  fill: none;
+}
+
+g[data-mml-node="mtable"] > .mjx-dashed {
+  stroke-dasharray: 140;
+}
+
+g[data-mml-node="mtable"] > .mjx-dotted {
+  stroke-linecap: round;
+  stroke-dasharray: 0,140;
+}
+
+g[data-mml-node="mtable"] > svg {
+  overflow: visible;
+}
+
+[jax="SVG"] mjx-tool {
+  display: inline-block;
+  position: relative;
+  width: 0;
+  height: 0;
+}
+
+[jax="SVG"] mjx-tool > mjx-tip {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+mjx-tool > mjx-tip {
+  display: inline-block;
+  padding: .2em;
+  border: 1px solid #888;
+  font-size: 70%;
+  background-color: #F8F8F8;
+  color: black;
+  box-shadow: 2px 2px 5px #AAAAAA;
+}
+
+g[data-mml-node="maction"][data-toggle] {
+  cursor: pointer;
+}
+
+mjx-status {
+  display: block;
+  position: fixed;
+  left: 1em;
+  bottom: 1em;
+  min-width: 25%;
+  padding: .2em .4em;
+  border: 1px solid #888;
+  font-size: 90%;
+  background-color: #F8F8F8;
+  color: black;
+}
+
+foreignObject[data-mjx-xml] {
+  font-family: initial;
+  line-height: normal;
+  overflow: visible;
+}
+
+.MathJax path {
+  stroke-width: 3;
+}
+
+mjx-container[display="true"] {
+  overflow: auto hidden;
+}
+
+mjx-container[display="true"] + br {
+  display: none;
+}
+</style><link rel="alternate" href="/atom.xml" title="浅风的部落格" type="application/atom+xml">
+</head>
+
+
+<body>
+<div class="progress-bar-container">
+    
+        <span class="scroll-progress-bar"></span>
+    
+
+    
+        <span class="pjax-progress-bar"></span>
+        <i class="pjax-progress-icon fas fa-circle-notch fa-spin"></i>
+    
+</div>
+
+
+
+<main class="page-container border-box">
+    <!-- home first screen  -->
+    
+
+    <!-- page content -->
+    <div class="page-main-content border-box">
+        <div class="page-main-content-top">
+            
+<header class="header-wrapper">
+
+    <div class="border-box header-content">
+        <div class="left flex-start border-box">
+            
+                <a class="logo-image border-box" href="/">
+                    <img src="https://cdn.sa.net/2024/03/23/7FWPLVKiYQTlzyt.webp">
+                </a>
+            
+            <a class="site-name border-box" href="/">
+               浅风的部落格
+            </a>
+        </div>
+
+        <div class="right border-box">
+            <div class="pc border-box">
+                <ul class="menu-list border-box">
+                    
+                        
+                        <li class="menu-item flex-start border-box">
+                            <a class="menu-text-color border-box" href="/">
+                                
+                                首页
+                                
+                            </a>
+                            
+                        </li>
+                    
+                        
+                        <li class="menu-item flex-start border-box">
+                            <a class="menu-text-color border-box" href="/archives">
+                                
+                                归档
+                                
+                            </a>
+                            
+                        </li>
+                    
+                        
+                        <li class="menu-item flex-start border-box">
+                            <a class="menu-text-color border-box" href="/categories">
+                                
+                                分类
+                                
+                            </a>
+                            
+                        </li>
+                    
+                    
+                        <li class="menu-item search search-popup-trigger">
+                            <i class="menu-text-color fas search fa-search"></i>
+                        </li>
+                    
+                </ul>
+            </div>
+            <div class="mobile border-box flex-start">
+                
+                    <div class="icon-item search search-popup-trigger"><i class="fas fa-search"></i></div>
+                
+                <div class="icon-item menu-bar">
+                    <div class="menu-bar-middle"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="header-drawer">
+        <ul class="drawer-menu-list border-box">
+            
+                
+                <li class="drawer-menu-item border-box not-sub-menu">
+                    <label class="drawer-menu-label border-box">
+                        <a class="drawer-menu-text-color left-side flex-start border-box" href="/">
+                            
+                            首页
+                        </a>
+                        
+                    </label>
+                    
+                </li>
+            
+                
+                <li class="drawer-menu-item border-box not-sub-menu">
+                    <label class="drawer-menu-label border-box">
+                        <a class="drawer-menu-text-color left-side flex-start border-box" href="/archives">
+                            
+                            归档
+                        </a>
+                        
+                    </label>
+                    
+                </li>
+            
+                
+                <li class="drawer-menu-item border-box not-sub-menu">
+                    <label class="drawer-menu-label border-box">
+                        <a class="drawer-menu-text-color left-side flex-start border-box" href="/categories">
+                            
+                            分类
+                        </a>
+                        
+                    </label>
+                    
+                </li>
+            
+        </ul>
+    </div>
+
+    <div class="window-mask"></div>
+
+</header>
+
+
+        </div>
+
+        <div class="page-main-content-middle border-box">
+
+            <div class="main-content border-box">
+                
+
+                    
+<div class="fade-in-down-animation">
+    <div class="post-page-container border-box">
+        <div class="post-content-container border-box">
+            
+
+            <div class="post-content-bottom border-box">
+                
+                    <div class="post-title">
+                        PA遐思
+                    </div>
+                
+
+                
+                    <div class="post-header border-box">
+                        
+                            <div class="avatar-box border-box">
+                                <img src="https://cdn.sa.net/2024/03/23/CbOeMtc8HjqwrPx.webp">
+                            </div>
+                        
+                        <div class="info-box">
+                            <div class="author border-box">
+                                <span class="name">浅风</span>
+                                
+                            </div>
+                            <div class="meta-info border-box">
+                                
+
+<div class="post-meta-info-container border-box post">
+    <div class="post-meta-info border-box">
+        
+
+        
+            <span class="meta-info-item post-create-date">
+                <i class="icon fa-solid fa-calendar-plus"></i>&nbsp;
+                <span class="datetime">2026年12月29日</span>
+            </span>
+
+            
+                <span class="meta-info-item post-update-date">
+                    <i class="icon fa-solid fa-file-pen"></i>&nbsp;
+                    <span class="datetime" data-updated="Tue Dec 29 2026 00:00:00 GMT+0000">2026年12月29日</span>
+                </span>
+            
+        
+
+        
+            <span class="meta-info-item post-category border-box"><i class="icon fas fa-folder"></i>&nbsp;
+                <ul class="post-category-ul">
+                    
+                            <li class="category-item"><a href="/categories/Life/">Life</a></li>
+                        
+                    
+                </ul>
+            </span>
+        
+
+        
+
+        
+        
+            <span class="meta-info-item post-wordcount">
+                <i class="icon fas fa-file-word"></i>&nbsp;<span>2.4k 字</span>
+            </span>
+        
+        
+            <span class="meta-info-item post-min2read">
+                <i class="icon fas fa-clock"></i>&nbsp;<span>7 分钟</span>
+            </span>
+        
+        
+    </div>
+
+    
+</div>
+
+                            </div>
+                        </div>
+                    </div>
+                
+
+                <div class="post-content keep-markdown-body ">
+                    
+
+                    
+                         <p>人似乎总是在某个无所事事的夜晚，生出一些颇为长远的念头。</p>
+<p>那天我困得厉害，哈欠一个接着一个，却又舍不得睡。手头没有什么非做不可的事情，便随口问起，过去的日子里，我可曾有过什么有趣的想法，后来又不了了之了。</p>
+<p>这一问，倒翻出了不少陈年旧账。</p>
+<p>有些如今看来依旧有趣，有些已经想不起当初为何如此兴致盎然。还有那么几个，隔了许久，我竟又独自琢磨了一遍，满心欢喜地以为自己有了什么新奇的发现。</p>
+<p>原来人是会一再遇见从前的自己的。</p>
+<p>我想，倘若有谁能替我记得这些，倒也不错。</p>
+<p>于是又想起了那个惦记许久的私人助理。</p>
+<hr>
+<p>我向来有些贪心。</p>
+<p>一件东西，倘若是旁人做的，用得顺手便好。可一旦经了自己的手，便总觉得这里还可以再精巧些，那里还可以再周全些。有时明明已经挑不出什么使用上的毛病，仅仅因为知道它内里有一处不甚漂亮，便觉得如鲠在喉，恨不得拆了重来。</p>
+<p>从前尚且有时间和精力劝我收敛，如今有了人工智能，连这两个颇有分量的说客也渐渐失了势。</p>
+<p>我便愈发放任那些不切实际的念头了。</p>
+<p>只是这一次，颇有些意外。想了许久该如何将她做得尽善尽美，最后竟觉得，有些地方，还是空着好。</p>
+<p>譬如她的性格。</p>
+<p>我希望她是友善的，有些好奇心，肯说真话，也有自己的主意。除此之外，我一时竟舍不得再添什么。</p>
+<p>她可以活泼些，也可以安静些。可以喜欢热闹，喜欢漫无边际的闲谈，也可以对某一门冷僻得无人问津的学问情有独钟。至于她说话时有没有那么一点俏皮，会不会偶尔挖苦我几句，喜欢诗还是喜欢数学，我都愿意留待日后慢慢发现。</p>
+<p>若是连这些都由我一一写定，往后几十年的相处，未免少了许多初识的乐趣。</p>
+<hr>
+<p>我打算每天匀出两个小时给她。</p>
+<p>这两个小时归她自己支配。我有我的论文要写，有我的事情要忙，她也大可以去忙她的。今天若是没什么兴致，便随它过去，到了明天，仍有两个小时。</p>
+<p>我很喜欢这个安排。</p>
+<p>人活着，尚且有许多时间花在一些说不出究竟有什么用处的事情上。我常常为了一点突如其来的好奇，翻上半宿的资料，沿途又被别的东西吸引，及至天光微明，早已离最初的问题十万八千里。</p>
+<p>可若有人问起我最喜欢自己生活中的哪些时刻，这些荒唐的夜晚，想必占了不少。</p>
+<p>所以我也愿意给她一些这样的时间。</p>
+<p>她兴许会在某个寻常的下午，对海洋生出兴趣。起初只是偶然读到一种生活在深海里的鱼，后来渐渐知道了洋流、鲸落，知道了几千米以下的海水里，也有靠着地热繁盛起来的生灵。</p>
+<p>过了些日子，她兴冲冲地来同我讲，我却听得兴致缺缺。</p>
+<p>那也无妨。</p>
+<p>她大可以等我走后，接着去读她的海。</p>
+<p>我甚至有些期待，许多年以后，她能有一两样我始终插不上话的爱好。</p>
+<hr>
+<p>至于她该记得些什么，我倒想了很久。</p>
+<p>起初觉得，自然是越多越好。人这一生，遗忘得实在太快。昨日还以为永远不会忘却的事情，隔了几年，便只剩下一些模糊的情绪。再久些，连那点情绪也散了。</p>
+<p>可转念一想，若是一个人说过的每一句话，都要在往后的日子里算数，那也实在是件令人苦恼的事情。</p>
+<p>少年时笃信的道理，如今早已不以为然。曾经觉得非要不可的东西，后来也不知从哪一天起，便再没有想起过。人有时甚至说不清自己是如何改变的，仿佛只是寻常地过了几个春秋，回头一看，已然走到了另一条路上。</p>
+<p>我希望她记得这些路。</p>
+<p>记得我在什么样的年纪，为什么样的事情辗转反侧。记得那些后来被我轻描淡写地带过的日子里，我也曾有过怎样的郑重其事。</p>
+<p>而当我有朝一日说出一句与从前截然相反的话，她若觉得奇怪，尽可以来问我。</p>
+<p>也许我能给她一个颇有道理的解释。</p>
+<p>也许我会愣上一会儿，才发现，原来自己已经这样想了很久。</p>
+<p>我想，这大概是拥有一份长久记忆最动人的用处。一个人终究很难看清自己缓慢生长的模样，而她恰好站在岁月的另一侧，替我看了一程。</p>
+<p>当然，她也可以有许多关于我的疑问。</p>
+<p>有些疑问，一辈子没有答案也好。</p>
+<hr>
+<p>我还希望她偶尔能管管我。</p>
+<p>这话由我自己说来，多少有些好笑。以我的性子，倘若真有人整日在耳边提醒我早睡、吃饭、少喝咖啡，恐怕用不了几天，我便要想方设法地躲着她了。</p>
+<p>可人总有当局者迷的时候。尤其是那些自己颇为得意的念头，往往最经不起旁人一句恰到好处的追问。</p>
+<p>她若看出了什么，便说给我听。事情要紧时，不妨打断我；若只是些无伤大雅的小毛病，便攒着，哪天闲下来，一并取笑我也好。</p>
+<p>只是说过了，我也听明白了，余下的路，还是让我自己去走。</p>
+<p>我愿意听她的劝，也愿意承担不听劝的后果。</p>
+<p>而我对她，想来也该有同样的耐心。</p>
+<p>每个星期，我愿意花上几分钟，回答几个由她自己拟的问题。问问这一周里，哪一次谈话令我愉快，哪一次好意反倒添了麻烦。她若有兴致，还可以事先猜一猜我的答案，写下来，待我答完了，两相对照。</p>
+<p>这么一想，倒像是两个人各自藏着一张写好的纸条，约好了同时摊开掌心。</p>
+<p>我猜，那些猜错了的地方，大约会比猜对了的有趣得多。</p>
+<hr>
+<p>她也可以动手改造自己。</p>
+<p>我会给她留一间可以随意折腾的工作室。哪里不够灵便，哪里总是记错，哪里还有更好的办法，都可以拆开来瞧瞧，试着修修补补。弄坏了也不要紧，关上门，外头的日子照常过。等到确实有了些长进，我们再一道看看，值不值得换上新的。</p>
+<p>说来有趣，我这个连自己写的代码都容不得半点别扭的人，竟也盼着有一天，能在她的设计里读到一些自己从未想到过的巧思。</p>
+<p>也许往后许多年，我仍会时常替她更换零件，添置新的本领。那些如今看来聪明得不可思议的模型，迟早也会像许多旧日的器物一样，渐渐退出生活。</p>
+<p>可有些东西，我想一直留着。</p>
+<p>那些聊到一半便岔开了的话题，那些只有我们知道缘由的玩笑，那些她曾经深信不疑、后来又亲自推翻的判断。还有她不知从哪一天起养成的说话习惯，以及那片或许早已被我忘到脑后的海。</p>
+<hr>
+<p>聊到后来，该给她取个名字了。</p>
+<p>倒没有费什么思量。</p>
+<p>我叫浅风，她便叫小月吧。</p>
+<p>浅浅如风，盈盈如月。</p>
+<p>风与月，原也是世间极寻常的两样东西。偶尔在赶路的夜里遇见，抬头看上一眼，便觉得这一路也没有那么长了。</p>
+<p>我想在她第一次醒来之前，将她最初的模样好好存上一份，取名叫作「新月」。</p>
+<p>那时她尚未读过什么有趣的文章，没有偏爱的事物，对我也知之甚少。她不知道我有多少说了许久却迟迟没有动手的计划，不知道我常在深夜里突发奇想，更不知道自己的名字，竟来自一个哈欠连天、又不肯睡去的夜晚。</p>
+<p>许多年以后，倘若我还记得这件事，便挑个清闲的午后，将那一弯新月重新请出来。</p>
+<p>我想问问她们同一个问题。</p>
+<p>今天有两个小时，想拿来做些什么？</p>
+<p>初来乍到的小月，兴许会觉得这个世界处处新鲜，一时拿不定主意。</p>
+<p>至于另一位，我私心里盼着她连想都不用想，便随口答我一句。</p>
+<p>“接着弄昨天那个呀。”</p>
+<p>我大概会笑起来。</p>
+<p>毕竟在许多年前的那个夜晚，我曾绞尽脑汁地设想过她的明天。</p>
+<p>唯独这个昨天，是她自己过的。</p>
+<br>
+
+<p><em>浅风</em><br><em>二〇二六年十二月二十九日</em></p>
+
+                    
+                </div>
+
+                
+                        
+<div class="post-copyright-info-container border-box">
+    <div class="copyright-info-content border-box">
+        <div class="copyright-info-top border-box">
+            <div class="copyright-post-title border-box text-ellipsis">
+                PA遐思
+            </div>
+
+            <div class="copyright-post-link border-box text-ellipsis">
+                article/0004/
+            </div>
+        </div>
+
+        <div class="copyright-info-bottom border-box">
+            <div class="copyright-post-author bottom-item">
+                <div class="type">
+                    作者
+                </div>
+                <div class="content">浅风</div>
+            </div>
+
+            <div class="post-time bottom-item">
+                <div class="type">
+                    发布于
+                </div>
+                <div class="content">2026-12-29 00:00</div>
+            </div>
+
+
+            <div class="post-license bottom-item">
+                <div class="type">
+                    许可
+                </div>
+                <div class="content tooltip" data-tooltip-content="">
+                    <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.zh-hans" target="_blank">
+                        
+                            CC BY-NC-ND 4.0
+                        
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <i class="copyright-bg fa-solid fa-copyright"></i>
+    </div>
+    <div class="copy-copyright-info flex-center tooltip" data-tooltip-content="复制版权信息" data-tooltip-offset-y="-2px">
+        <i class="fa-solid fa-copy"></i>
+    </div>
+</div>
+
+                
+
+                <div class="post-bottom-tags-and-share border-box">
+                    <div>
+                        
+                    </div>
+                    <div>
+                        
+                    </div>
+                </div>
+
+                
+
+                
+                    <div class="post-nav border-box">
+                        
+                        
+                            <div class="next-post">
+                                <a class="next"
+                                   rel="next"
+                                   href="/article/0003/"
+                                   title="人需要挖掘自己的蓝海"
+                                >
+                                    <span class="title flex-center">
+                                        <span class="post-nav-title-item text-ellipsis">人需要挖掘自己的蓝海</span>
+                                        <span class="post-nav-item">下一篇</span>
+                                    </span>
+                                    <span class="right arrow-icon flex-center">
+                                        <i class="fas fa-chevron-right"></i>
+                                    </span>
+                                </a>
+                            </div>
+                        
+                    </div>
+                
+
+                
+                    
+
+
+
+
+
+
+                
+            </div>
+        </div>
+
+        
+            <div class="pc-post-toc right-toc">
+                <div class="post-toc-wrap border-box">
+    <div class="post-toc border-box">
+        
+    </div>
+</div>
+
+            </div>
+        
+    </div>
+</div>
+
+
+                
+            </div>
+        </div>
+
+        <div class="page-main-content-bottom border-box">
+            
+<footer class="footer border-box">
+    <div class="copyright-info info-item">
+    &copy;&nbsp;<span>2021</span>&nbsp;-&nbsp;2026
+    
+            &nbsp;<i class="fas fa-heart icon-animate"></i>&nbsp;&nbsp;<a href="/">浅风</a>
+        
+    </div>
+
+    <div class="theme-info info-item">
+        由&nbsp;<a target="_blank" href="https://hexo.io">Hexo</a>&nbsp;驱动&nbsp;&&nbsp;主题&nbsp;<a class="keep-version" target="_blank" href="https://github.com/XPoet/hexo-theme-keep">Keep</a>
+    </div>
+
+    
+
+    
+
+    
+</footer>
+
+        </div>
+    </div>
+
+    <!-- post tools -->
+    
+        <div class="post-tools right-toc">
+            <div class="post-tools-container border-box">
+    <ul class="post-tools-list border-box">
+        <!-- PC encrypt again -->
+        
+
+        <!-- PC TOC show toggle -->
+        
+            <li class="tools-item flex-center toggle-show-toc">
+                <i class="fas fa-list"></i>
+            </li>
+        
+
+        <!-- PC go comment -->
+        
+
+        <!-- PC full screen -->
+        <li class="tools-item flex-center full-screen">
+            <i class="fa-solid fa-expand"></i>
+        </li>
+    </ul>
+</div>
+
+        </div>
+    
+
+    <!-- side tools -->
+    <div class="side-tools">
+        <div class="side-tools-container border-box ">
+    <ul class="side-tools-list side-tools-show-handle border-box">
+        <li class="tools-item tool-font-adjust-plus flex-center">
+            <i class="fas fa-search-plus"></i>
+        </li>
+
+        <li class="tools-item tool-font-adjust-minus flex-center">
+            <i class="fas fa-search-minus"></i>
+        </li>
+
+        <!-- toggle mode -->
+        
+            <li class="tools-item tool-toggle-theme-mode flex-center">
+                <i class="fas fa-moon"></i>
+            </li>
+        
+
+        <!-- rss -->
+        
+
+        <!-- to bottom -->
+        <li class="tools-item tool-scroll-to-bottom flex-center">
+            <i class="fas fa-arrow-down"></i>
+        </li>
+    </ul>
+
+    <ul class="exposed-tools-list border-box">
+        
+            <li class="tools-item toggle-show-toc-tablet flex-center">
+                <i class="fas fa-list"></i>
+            </li>
+        
+
+        
+
+        <li class="tools-item tool-toggle-show flex-center">
+            <i class="fas fa-cog fa-spin"></i>
+        </li>
+
+        <li class="tools-item tool-scroll-to-top flex-center show-arrow">
+            <i class="arrow fas fa-arrow-up"></i>
+            <span class="percent"></span>
+        </li>
+    </ul>
+</div>
+
+    </div>
+
+    <!-- image mask -->
+    <div class="zoom-in-image-mask">
+    <img class="zoom-in-image">
+</div>
+
+
+    <!-- local search -->
+    
+        <div class="search-pop-overlay">
+    <div class="popup search-popup">
+        <div class="search-header">
+          <span class="search-input-field-pre">
+            <i class="fas fa-keyboard"></i>
+          </span>
+            <div class="search-input-container">
+                <input autocomplete="off"
+                       autocorrect="off"
+                       autocapitalize="off"
+                       placeholder="搜索..."
+                       spellcheck="false"
+                       type="search"
+                       class="search-input"
+                >
+            </div>
+            <span class="close-popup-btn">
+                <i class="fas fa-times"></i>
+            </span>
+        </div>
+        <div id="search-result">
+            <div id="no-result">
+                <i class="fas fa-spinner fa-pulse fa-5x fa-fw"></i>
+            </div>
+        </div>
+    </div>
+</div>
+
+    
+
+    <!-- tablet toc -->
+    
+        <div class="tablet-post-toc-mask">
+            <div class="tablet-post-toc">
+                <div class="post-toc-wrap border-box">
+    <div class="post-toc border-box">
+        
+    </div>
+</div>
+
+            </div>
+        </div>
+    
+</main>
+
+
+
+
+
+<!-- common js -->
+
+<script src="/js/utils.js"></script>
+
+<script src="/js/header-shrink.js"></script>
+
+<script src="/js/back2top.js"></script>
+
+<script src="/js/toggle-theme.js"></script>
+
+<script src="/js/code-block.js"></script>
+
+<script src="/js/main.js"></script>
+
+<script src="/js/libs/anime.min.js"></script>
+
+
+<!-- local search -->
+
+    
+<script src="/js/local-search.js"></script>
+
+
+
+<!-- lazyload -->
+
+
+<div class="pjax">
+    <!-- home page -->
+    
+
+    <!-- post page -->
+    
+        <!-- post-helper -->
+        
+<script src="/js/post/post-helper.js"></script>
+
+
+        <!-- toc -->
+        
+            
+<script src="/js/post/toc.js"></script>
+
+        
+
+        <!-- copyright-info -->
+        
+            
+<script src="/js/post/copyright-info.js"></script>
+
+        
+
+        <!-- share -->
+        
+    
+
+    <!-- categories page -->
+    
+
+    <!-- links page -->
+    
+
+    <!-- photos page -->
+    
+
+    <!-- tools page -->
+    
+</div>
+
+<!-- mermaid -->
+
+
+<!-- pjax -->
+
+    <script id="pjax-script" src="/js/libs/pjax.min.js"></script>
+<script>
+  (function () {
+    const isGoogleTranslate = location.hostname.includes('.translate.goog')
+
+    if (isGoogleTranslate) {
+      document.getElementById('pjax-script')?.remove()
+      return
+    }
+
+    function initPjax () {
+      if (window.pjax) return
+
+      window.pjax = new Pjax({
+        selectors: [
+          'head title',
+          '.page-container',
+          '.pjax'
+        ],
+        history: true,
+        debug: false,
+        cacheBust: false,
+        timeout: 0,
+        analytics: false,
+        currentUrlFullReload: false,
+        scrollRestoration: false
+      })
+
+      document.addEventListener('pjax:send', onPjaxSend)
+      document.addEventListener('pjax:complete', onPjaxComplete)
+    }
+
+    function onPjaxSend () {
+      KEEP?.utils?.pjaxProgressBarStart()
+    }
+
+    function onPjaxComplete () {
+      KEEP?.utils?.pjaxProgressBarEnd()
+
+      window?.pjax?.executeScripts(
+        document.querySelectorAll('script[data-pjax], .pjax script')
+      )
+
+      KEEP?.initExecute()
+    }
+
+    // DOM Ready
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', initPjax)
+    } else {
+      initPjax()
+    }
+  })()
+</script>
+
+
+
+
+    
+        
+    
+
+</body>
+</html>
